@@ -1,0 +1,298 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Mar 30 02:39:12 2026
+# Process ID         : 2875
+# Current directory  : /media/share/Alchitry/clock_demo/build/vivado/clock_demo.runs/synth_1
+# Command line       : vivado -log alchitry_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source alchitry_top.tcl
+# Log file           : /media/share/Alchitry/clock_demo/build/vivado/clock_demo.runs/synth_1/alchitry_top.vds
+# Journal file       : /media/share/Alchitry/clock_demo/build/vivado/clock_demo.runs/synth_1/vivado.jou
+# Running On         : debian
+# Platform           : Debian
+# Operating System   : Debian GNU/Linux 12 (bookworm)
+# Processor Detail   : VirtualApple @ 2.50GHz
+# CPU Frequency      : 2502.057 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 16754 MB
+# Swap memory        : 21474 MB
+# Total Virtual      : 38229 MB
+# Available Virtual  : 35713 MB
+#-----------------------------------------------------------
+source alchitry_top.tcl -notrace
+Command: synth_design -top alchitry_top -part xc7a35tftg256-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tftg256-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 2948
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 3159.984 ; gain = 480.293 ; free physical = 9922 ; free virtual = 32392
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'alchitry_top' [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/alchitry_top.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_various' [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.runs/synth_1/.Xil/Vivado-2875-debian/realtime/clk_wiz_various_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_various' (0#1) [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.runs/synth_1/.Xil/Vivado-2875-debian/realtime/clk_wiz_various_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'reset_conditioner' [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/reset_conditioner.sv:7]
+	Parameter STAGES bound to: 3'b100 
+INFO: [Synth 8-6155] done synthesizing module 'reset_conditioner' (0#1) [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/reset_conditioner.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'edge_detector' [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/edge_detector.sv:7]
+	Parameter RISE bound to: 1'b1 
+	Parameter FALL bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'edge_detector' (0#1) [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/edge_detector.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'multi_seven_seg' [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/multi_seven_seg.sv:7]
+	Parameter DIGITS bound to: 3'b100 
+	Parameter DIV bound to: 5'b10000 
+INFO: [Synth 8-6157] synthesizing module 'counter' [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/counter.sv:7]
+	Parameter SIZE bound to: 2 - type: integer 
+	Parameter DIV bound to: 5'b10000 
+	Parameter TOP bound to: 4'b0011 
+	Parameter UP bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'counter' (0#1) [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/counter.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'seven_seg' [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/seven_seg.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'seven_seg' (0#1) [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/seven_seg.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'decoder' [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/decoder.sv:7]
+	Parameter WIDTH bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'decoder' (0#1) [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/decoder.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'multi_seven_seg' (0#1) [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/multi_seven_seg.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'multi_decimal_counter' [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/multi_decimal_counter.sv:7]
+	Parameter DIGITS bound to: 3'b100 
+INFO: [Synth 8-6157] synthesizing module 'decimal_counter' [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/decimal_counter.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'decimal_counter' (0#1) [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/decimal_counter.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'multi_decimal_counter' (0#1) [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/multi_decimal_counter.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'counter__parameterized0' [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/counter.sv:7]
+	Parameter SIZE bound to: 1'b1 
+	Parameter DIV bound to: 5'b11000 
+	Parameter TOP bound to: 1'b0 
+	Parameter UP bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'counter__parameterized0' (0#1) [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/counter.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'alchitry_top' (0#1) [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.srcs/sources_1/imports/source/alchitry_top.sv:7]
+WARNING: [Synth 8-3917] design alchitry_top has port led[7] driven by constant 0
+WARNING: [Synth 8-3917] design alchitry_top has port led[6] driven by constant 0
+WARNING: [Synth 8-3917] design alchitry_top has port led[5] driven by constant 0
+WARNING: [Synth 8-7129] Port io_button[4] in module alchitry_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port io_button[3] in module alchitry_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port io_button[2] in module alchitry_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port io_button[1] in module alchitry_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port io_button[0] in module alchitry_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 3250.301 ; gain = 570.609 ; free physical = 9827 ; free virtual = 32300
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 3265.371 ; gain = 585.680 ; free physical = 9807 ; free virtual = 32279
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 3265.371 ; gain = 585.680 ; free physical = 9807 ; free virtual = 32279
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3266.203 ; gain = 0.074 ; free physical = 9802 ; free virtual = 32275
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.gen/sources_1/ip/clk_wiz_various/clk_wiz_various/clk_wiz_various_in_context.xdc] for cell 'clocks'
+Finished Parsing XDC File [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.gen/sources_1/ip/clk_wiz_various/clk_wiz_various/clk_wiz_various_in_context.xdc] for cell 'clocks'
+Parsing XDC File [/media/share/Alchitry/clock_demo/build/constraint/alchitry.xdc]
+CRITICAL WARNING: [Constraints 18-1056] Clock 'clk_0' completely overrides clock 'clk'.
+New: create_clock -period 10.000 -name clk_0 -waveform {0.000 5.000} [get_ports clk], [/media/share/Alchitry/clock_demo/build/constraint/alchitry.xdc:4]
+Previous: create_clock -period 10.000 [get_ports clk], [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.gen/sources_1/ip/clk_wiz_various/clk_wiz_various/clk_wiz_various_in_context.xdc:1]
+Resolution: Review the constraint files and remove the redundant clock definition(s). If the clock constraints are not saved in a file, you can first save the constraints to an XDC file and reload the design once the constraints have been corrected.
+Finished Parsing XDC File [/media/share/Alchitry/clock_demo/build/constraint/alchitry.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/media/share/Alchitry/clock_demo/build/constraint/alchitry.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/alchitry_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/alchitry_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/media/share/Alchitry/clock_demo/build/constraint/au_props.xdc]
+Finished Parsing XDC File [/media/share/Alchitry/clock_demo/build/constraint/au_props.xdc]
+Parsing XDC File [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/media/share/Alchitry/clock_demo/build/vivado/clock_demo.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3379.027 ; gain = 0.000 ; free physical = 9731 ; free virtual = 32219
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3381.332 ; gain = 0.000 ; free physical = 9723 ; free virtual = 32212
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3381.746 ; gain = 702.055 ; free physical = 9701 ; free virtual = 32191
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tftg256-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3389.867 ; gain = 710.176 ; free physical = 9700 ; free virtual = 32190
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3389.953 ; gain = 710.262 ; free physical = 9709 ; free virtual = 32199
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 3390.285 ; gain = 710.594 ; free physical = 9759 ; free virtual = 32249
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    4 Bit       Adders := 4     
++---Registers : 
+	                4 Bit    Registers := 5     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   4 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design alchitry_top has port led[7] driven by constant 0
+WARNING: [Synth 8-3917] design alchitry_top has port led[6] driven by constant 0
+WARNING: [Synth 8-3917] design alchitry_top has port led[5] driven by constant 0
+WARNING: [Synth 8-3917] design alchitry_top has port io_segment[7] driven by constant 1
+WARNING: [Synth 8-7129] Port io_button[4] in module alchitry_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port io_button[3] in module alchitry_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port io_button[2] in module alchitry_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port io_button[1] in module alchitry_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port io_button[0] in module alchitry_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 3390.285 ; gain = 710.594 ; free physical = 9745 ; free virtual = 32241
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:27 . Memory (MB): peak = 3390.285 ; gain = 710.594 ; free physical = 9661 ; free virtual = 32165
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 3407.949 ; gain = 728.258 ; free physical = 9639 ; free virtual = 32142
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 3408.156 ; gain = 728.465 ; free physical = 9638 ; free virtual = 32142
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 3586.121 ; gain = 906.430 ; free physical = 9460 ; free virtual = 31963
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 3586.137 ; gain = 906.445 ; free physical = 9460 ; free virtual = 31963
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 3586.195 ; gain = 906.504 ; free physical = 9460 ; free virtual = 31963
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 3586.203 ; gain = 906.512 ; free physical = 9460 ; free virtual = 31963
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 3586.227 ; gain = 906.535 ; free physical = 9460 ; free virtual = 31963
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 3586.230 ; gain = 906.539 ; free physical = 9460 ; free virtual = 31963
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+----------------+----------+
+|      |BlackBox name   |Instances |
++------+----------------+----------+
+|1     |clk_wiz_various |         1|
++------+----------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |clk_wiz_various |     1|
+|2     |CARRY4          |    12|
+|3     |LUT1            |     7|
+|4     |LUT2            |     6|
+|5     |LUT3            |     4|
+|6     |LUT4            |    19|
+|7     |LUT5            |     2|
+|8     |LUT6            |     7|
+|9     |FDPE            |     4|
+|10    |FDRE            |    60|
+|11    |IBUF            |    26|
+|12    |OBUF            |    45|
++------+----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 3586.266 ; gain = 906.574 ; free physical = 9460 ; free virtual = 31963
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 9 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 3586.305 ; gain = 790.656 ; free physical = 9460 ; free virtual = 31963
+Synthesis Optimization Complete : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 3586.316 ; gain = 906.613 ; free physical = 9460 ; free virtual = 31963
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3586.441 ; gain = 0.000 ; free physical = 9454 ; free virtual = 31959
+INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3612.652 ; gain = 0.000 ; free physical = 9753 ; free virtual = 32260
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 6295fbcd
+INFO: [Common 17-83] Releasing license: Synthesis
+37 Infos, 17 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 3614.695 ; gain = 1158.375 ; free physical = 9734 ; free virtual = 32241
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2475.173; main = 2151.423; forked = 423.103
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 5267.859; main = 3612.730; forked = 1729.633
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3638.301 ; gain = 0.461 ; free physical = 9743 ; free virtual = 32250
+INFO: [Common 17-1381] The checkpoint '/media/share/Alchitry/clock_demo/build/vivado/clock_demo.runs/synth_1/alchitry_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file alchitry_top_utilization_synth.rpt -pb alchitry_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Mar 30 02:40:01 2026...

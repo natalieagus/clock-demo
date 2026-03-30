@@ -1,0 +1,287 @@
+/*
+
+AMD Vivado v2025.2 (64-bit) [Major: 2025, Minor: 2]
+SW Build: 6299465 on Fri Nov 14 12:34:56 MST 2025
+IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
+IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
+
+Process ID (PID): 2078
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Mon Mar 30 01:47:28 PDT 2026
+Time zone: 	Pacific Standard Time (US/Pacific)
+
+OS: PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+OS Version: 6.1.0-32-arm64
+OS Architecture: amd64
+Available processors (cores): 4
+LSB Release Description: Debian GNU/Linux 12 (bookworm)
+
+Display: 0
+Screen size: 1920x1080
+Local screen bounds: x = 0, y = 32, width = 1920, height = 1048
+Screen resolution (DPI): 100
+Available screens: 1
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+Scale size: 12
+OS font scaling: 100%
+Anti-Alias Enabled: true
+
+Java version: 	21.0.5 64-bit
+
+Java home: 	/home/debian/Xilinx/2025.2/tps/lnx64/jre21.0.5_11
+Java executable: 	/home/debian/Xilinx/2025.2/tps/lnx64/jre21.0.5_11/bin/java
+Java arguments: 	[-Dsun.java2d.pmoffscreen=false, -Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2, -Dsun.java2d.xrender=false, -Dsun.java2d.uiScale.enabled=false, -Dswing.aatext=true, -XX:-UsePerfData, -Djdk.map.althashing.threshold=512, -XX:StringTableSize=4072, -XX:+UseStringDeduplication, -XX:MaxGCPauseMillis=200, -XX:ParallelGCThreads=4, -XX:+ParallelRefProcEnabled, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.base/java.nio=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.table=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.desktop/sun.awt.shell=ALL-UNNAMED, --add-exports=java.base/sun.security.action=ALL-UNNAMED, --add-exports=java.desktop/sun.font=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, -XX:NewSize=80m, -XX:MaxNewSize=80m, -Xms812m, -Xmx6144m, -Xss10m, -Xrs]
+Java initial memory (-Xms): 	812 MB
+Java maximum memory (-Xmx):	 6 GB
+
+User name: 	root
+User home directory: /root
+User working directory: /media/share/Alchitry/clock_demo/cores
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /home/debian/Xilinx/2025.2
+HDI_APPROOT: /home/debian/Xilinx/2025.2/Vivado
+RDI_DATADIR: /media/share/Alchitry/clock_demo/cores/:/home/debian/Xilinx/2025.2/data
+RDI_BINDIR: /home/debian/Xilinx/2025.2/Vivado/bin
+
+Vivado preferences file: /root/.Xilinx/Vivado/2025.2/vivado.xml
+Vivado preferences directory: /root/.Xilinx/Vivado/2025.2/
+Vivado layouts directory: /root/.Xilinx/Vivado/2025.2/data/layouts
+PlanAhead jar file: 	/home/debian/Xilinx/2025.2/Vivado/lib/classes/planAhead.jar
+Vivado log file: 	
+Vivado journal file: 	
+Engine tmp dir: 	./.Xil/Vivado-2078-debian
+Non-Default Parameters:	[]
+
+Xilinx & AMD Environment Variables
+--------------------------------------------------------------------------------------------
+RDI_APPROOT: /home/debian/Xilinx/2025.2/Vivado
+RDI_BASEROOT: /home/debian/Xilinx/2025.2
+RDI_BINROOT: /home/debian/Xilinx/2025.2/Vivado/bin
+RDI_BUILD: yes
+RDI_DATADIR: :/home/debian/Xilinx/2025.2/data
+RDI_INSTALLROOT: /home/debian/Xilinx
+RDI_INSTALLVER: Vivado
+RDI_JAVA_PLATFORM: 
+RDI_JAVA_VERSION: 21.0.5_11
+RDI_LIBDIR: /home/debian/Xilinx/2025.2/Vivado/lib/lnx64.o/Default:/home/debian/Xilinx/2025.2/Vivado/lib/lnx64.o
+RDI_OPT_EXT: .o
+RDI_PATCHROOT: 
+RDI_PLATFORM: lnx64
+RDI_PREPEND_PATH: /home/debian/Xilinx/2025.2/Vitis/bin:/home/debian/Xilinx/2025.2/Vivado/ids_lite/ISE/bin/lin64
+RDI_PROG: /home/debian/Xilinx/2025.2/Vivado/bin/unwrapped/lnx64.o/vivado
+RDI_SESSION_INFO: /media/share/Alchitry/clock_demo/cores:13032
+RDI_SHARED_DATA: 
+RDI_TPS_ROOT: /home/debian/Xilinx/2025.2/Vivado/tps/lnx64
+RDI_USE_JDK21: True
+SHELL: /bin/bash
+VIVADO_DISABLE_MULTIPROCESS: 1
+XILINX: /home/debian/Xilinx/2025.2/Vivado/ids_lite/ISE
+XILINX_DISABLE_RUNS_PARALLEL: 1
+XILINX_DSP: /home/debian/Xilinx/2025.2/Vivado/ids_lite/ISE
+XILINX_HLS: /home/debian/Xilinx/2025.2/Vitis
+XILINX_MAX_THREADS: 1
+XILINX_NO_HELPER_PROCESS: 1
+XILINX_NO_RUN_FORK: 1
+XILINX_PLANAHEAD: /home/debian/Xilinx/2025.2/Vivado
+XILINX_SDK: /home/debian/Xilinx/2025.2/Vitis
+XILINX_TCL_THREADING: 0
+XILINX_VITIS: /home/debian/Xilinx/2025.2/Vitis
+XILINX_VIVADO: /home/debian/Xilinx/2025.2/Vivado
+XILINX_VIVADO_MAX_THREADS: 1
+
+
+GUI allocated memory:	812 MB
+GUI max memory:		6,144 MB
+Engine allocated memory: 2,910 MB
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// Opening Vivado Project: /media/share/Alchitry/clock_demo/cores/managed_ip_project/managed_ip_project.xpr. Version: Vivado v2025.2 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: FLOW_ADDED
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_CURRENT
+// TclEventType: MSGMGR_REFRESH_MSG
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 109 MB (+112157kb) [00:00:21]
+// [Engine Memory]: 2,817 MB (+2802444kb) [00:00:21]
+// WARNING: HEventQueue.dispatchEvent() is taking  4013 ms.
+// Tcl Message: open_project /media/share/Alchitry/clock_demo/cores/managed_ip_project/managed_ip_project.xpr 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/debian/Xilinx/2025.2/data/ip'. 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,939 MB. GUI used memory: 69 MB. Current time: 3/30/26, 1:47:28 AM PDT
+// Tcl Message: open_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 10859.137 ; gain = 123.023 ; free physical = 11196 ; free virtual = 33767 
+// Project name: managed_ip_project; location: /media/share/Alchitry/clock_demo/cores/managed_ip_project; part: xc7a35tftg256-1
+dismissDialog("Open Project"); // bk (Open Project Progress)
+// [GUI Memory]: 117 MB (+2582kb) [00:00:29]
+setText("PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE_SEARCH_FIELD", "clocking"); // OverlayTextField (PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE_SEARCH_FIELD)
+applyEnter(PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE, (String) null); // z (PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE)
+// PAPropertyPanels.initPanels (/home/debian/Xilinx/2025.2/data) elapsed time: 0.2s
+selectTreeTable(PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE, "Clocking Wizard ; AXI4 ; Production ; Included ; xilinx.com:ip:clk_wiz:6.0", 3, "Clocking Wizard", 0, false); // z (PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE)
+expandTreeTable(PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE, "Clocking Wizard ; AXI4 ; Production ; Included ; xilinx.com:ip:clk_wiz:6.0", 3); // z (PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE)
+selectTreeTable(PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE, "Clocking Wizard ; AXI4 ; Production ; Included ; xilinx.com:ip:clk_wiz:6.0", 3, "Clocking Wizard", 0, false, false, false, false, false, true); // z (PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE) - Double Click
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_CORE
+// TclEventType: LOAD_FEATURE
+// [Engine Memory]: 3,038 MB (+83816kb) [00:00:32]
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// WARNING: HEventQueue.dispatchEvent() is taking  1912 ms.
+dismissDialog("Customize IP"); // i (Customize IP Progress)
+// [Engine Memory]: 3,296 MB (+111032kb) [00:00:41]
+// HMemoryUtils.trashcanNow. Engine heap size: 3,321 MB. GUI used memory: 88 MB. Current time: 3/30/26, 1:47:46 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 3,323 MB. GUI used memory: 88 MB. Current time: 3/30/26, 1:47:47 AM PDT
+// Elapsed time: 12 seconds
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "Output Clocks", 1); // cL (PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE)
+// Elapsed time: 10 seconds
+selectCheckBox(PAResourceTtoZ.XPG_CheckBoxCellEditor_CHECKBOX, "clk_out2", true); // k (PAResourceTtoZ.XPG_CheckBoxCellEditor_CHECKBOX): TRUE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+setText(PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR, "50"); // I (PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR)
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+setText(PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR, "180"); // I (PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR)
+selectCheckBox(PAResourceTtoZ.XPG_CheckBoxCellEditor_CHECKBOX, "clk_out3", true); // k (PAResourceTtoZ.XPG_CheckBoxCellEditor_CHECKBOX): TRUE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+setText(PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR, "25"); // I (PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR)
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 3,308 MB. GUI used memory: 92 MB. Current time: 3/30/26, 1:48:27 AM PDT
+setText(PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR, "clk100"); // I (PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR)
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+setText(PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR, "clk50"); // I (PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR)
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+setText(PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR, "clk50_n"); // I (PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR)
+selectCheckBox(PAResourceTtoZ.XPG_CheckBoxCellEditor_CHECKBOX, "clk_out4", true); // k (PAResourceTtoZ.XPG_CheckBoxCellEditor_CHECKBOX): TRUE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+setText(PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR, "clk_25"); // I (PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR)
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+setText(PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR, "50"); // I (PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR)
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 3,510 MB. GUI used memory: 92 MB. Current time: 3/30/26, 1:48:51 AM PDT
+setText(PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR, "180"); // I (PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR)
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+setText(PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR, "0"); // I (PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR)
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 3,311 MB. GUI used memory: 92 MB. Current time: 3/30/26, 1:49:08 AM PDT
+// Elapsed time: 42 seconds
+setText(PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR, "25"); // I (PAResourceTtoZ.XPG_TextFieldCellEditor_TEXTFIELD_CELL_EDITOR)
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "Clocking Options", 0); // cL (PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE)
+// HMemoryUtils.trashcanNow. Engine heap size: 3,315 MB. GUI used memory: 92 MB. Current time: 3/30/26, 1:49:48 AM PDT
+// [GUI Memory]: 126 MB (+2992kb) [00:03:05]
+// HMemoryUtils.trashcanNow. Engine heap size: 3,310 MB. GUI used memory: 92 MB. Current time: 3/30/26, 1:50:28 AM PDT
+// Elapsed time: 48 seconds
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "Output Clocks", 1); // cL (PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE)
+// HMemoryUtils.trashcanNow. Engine heap size: 3,309 MB. GUI used memory: 92 MB. Current time: 3/30/26, 1:51:08 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 3,309 MB. GUI used memory: 92 MB. Current time: 3/30/26, 1:51:48 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 3,310 MB. GUI used memory: 92 MB. Current time: 3/30/26, 1:52:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 3,312 MB. GUI used memory: 92 MB. Current time: 3/30/26, 1:53:08 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 3,311 MB. GUI used memory: 92 MB. Current time: 3/30/26, 1:53:48 AM PDT
+// Elapsed time: 197 seconds
+setText("Component Name", "clk_wiz_custom"); // I (Component Name)
+selectButton(RDIResource.BaseDialog_OK, "OK", "Customize IP"); // f (RDIResource.BaseDialog_OK)
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// WARNING: HEventQueue.dispatchEvent() is taking  1401 ms.
+selectButton(PAResourceAtoD.CustomizeErrorDialog_OK, "OK", "Error Found"); // f (PAResourceAtoD.CustomizeErrorDialog_OK)
+dismissDialog("Error Found"); // y (dialog1)
+setText("Component Name", "clk_wiz_various"); // I (Component Name)
+selectButton(RDIResource.BaseDialog_OK, "OK", "Customize IP"); // f (RDIResource.BaseDialog_OK)
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// TclEventType: CREATE_IP_CORE
+dismissDialog("Customize IP"); // m (dialog0)
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: create_ip -name clk_wiz -vendor xilinx.com -library ip -version 6.0 -module_name clk_wiz_various -dir /media/share/Alchitry/clock_demo/cores 
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// TclEventType: COMPOSITE_FILE_CHANGE
+// TclEventType: FILESET_UPDATE_IP
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// [GUI Memory]: 137 MB (+5255kb) [00:06:56]
+// TclEventType: COMPOSITE_FILE_CHANGE
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// Tcl Message: generate_target {instantiation_template} [get_files /media/share/Alchitry/clock_demo/cores/clk_wiz_various/clk_wiz_various.xci] 
+// Tcl Message: INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_various'... 
+dismissDialog("Customize IP"); // bk (Customize IP Progress)
+// [GUI Memory]: 150 MB (+5896kb) [00:06:57]
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 11 seconds
+selectButton(PAResourceQtoS.SimpleOutputProductDialog_GENERATE_OUTPUT_PRODUCTS_IMMEDIATELY, "Generate", "Generate Output Products"); // f (PAResourceQtoS.SimpleOutputProductDialog_GENERATE_OUTPUT_PRODUCTS_IMMEDIATELY)
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// TclEventType: COMPOSITE_FILE_CHANGE
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// Tcl Message: generate_target all [get_files  /media/share/Alchitry/clock_demo/cores/clk_wiz_various/clk_wiz_various.xci] 
+// Tcl Message: INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_various'... INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_various'... INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_various'... INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_various'... 
+// Tcl Message: catch { config_ip_cache -export [get_ips -all clk_wiz_various] } 
+// Tcl Message: export_ip_user_files -of_objects [get_files /media/share/Alchitry/clock_demo/cores/clk_wiz_various/clk_wiz_various.xci] -no_script -sync -force -quiet 
+// TclEventType: RUN_ADD_COLLECTION
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// [GUI Memory]: 163 MB (+6081kb) [00:07:09]
+// TclEventType: RUN_ADD
+// TclEventType: RUN_ADD_COLLECTION
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// Tcl Message: create_ip_run [get_files -of_objects [get_fileset sources_1] /media/share/Alchitry/clock_demo/cores/clk_wiz_various/clk_wiz_various.xci] 
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// HMemoryUtils.trashcanNow. Engine heap size: 3,385 MB. GUI used memory: 86 MB. Current time: 3/30/26, 1:54:14 AM PDT
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// Tcl Message: launch_runs clk_wiz_various_synth_1 -jobs 4 
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// Tcl Message: [Mon Mar 30 01:54:15 2026] Launched clk_wiz_various_synth_1... Run output will be captured here: /media/share/Alchitry/clock_demo/cores/managed_ip_project/managed_ip_project.runs/clk_wiz_various_synth_1/runme.log 
+// TclEventType: PROJECT_CHANGE
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// TclEventType: RUN_STATUS_CHANGE
+selectButton("OptionPane.button", "OK", "Generate Output Products"); // JButton (OptionPane.button)
